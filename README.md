@@ -168,6 +168,4 @@ These insights support **data-driven decision-making for insurance management**.
 
 ---
 
-## 👨‍💻 Author
-
 **Nidhi Dhiliwal**
